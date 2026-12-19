@@ -1,5 +1,5 @@
 {% set name = "pyreadline3" %}
-{% set version = "3.5.6" %}
+{% set version = "3.6.1" %}
 
 
 package:
@@ -8,10 +8,10 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/pyreadline3-{{ version }}.tar.gz
-  sha256: 61e53218b99656091ddb077df9e71f25850e72e030b6183b39c9b7e6e4f4a9bf
+  sha256: b5a04666810e0c7727e6d701394e21684a7a2bae83545a87516f6fd4a1331a94
 
 build:
-  number: 1
+  number: 0
   script: {{ PYTHON }} -m pip install . -vv
   skip: true  # [not win]
 
